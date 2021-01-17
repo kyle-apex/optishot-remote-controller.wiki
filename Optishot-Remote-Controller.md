@@ -9,3 +9,7 @@
 3. Follow the instructions in the application to setup permissions and open the remote control url on your phone
 4. Open OptiShot2 (be sure to keep this application running)
 5. Enjoy!
+
+**Instructions**
+
+![Instructions](https://github.com/kyle-apex/optishot-remote-controller/blob/master/public/app-instructions.png?raw=true)
