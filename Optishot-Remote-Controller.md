@@ -1,4 +1,4 @@
-![App Preview](https://github.com/kyle-apex/optishot-remote-controller/blob/master/public/apppreview.png?raw=true)
+![App Preview](https://github.com/kyle-apex/optishot-remote-controller/blob/master/public/apppreview.png?raw=true&a=1)
 
 # Take control of your Optishot 2!
 
