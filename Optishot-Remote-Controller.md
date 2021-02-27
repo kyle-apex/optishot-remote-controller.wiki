@@ -4,7 +4,7 @@
 
 **Let's get started:**
 
-1. Download ([Mac](https://github.com/kyle-apex/optishot-remote-controller/releases/latest/download/Optishot.Remote.Controller.dmg) | [Windows](https://github.com/kyle-apex/optishot-remote-controller/releases/latest/download/Optishot.Remote.Controller.exe)) and open the application
+1. Download ([Mac](https://github.com/kyle-apex/optishot-remote-controller/releases/latest/download/Optishot.Remote.Controller.dmg) | [Windows](https://github.com/kyle-apex/optishot-remote-controller/releases/latest/download/Optishot.Remote.Controller.exe) | [Windows32](https://github.com/kyle-apex/optishot-remote-controller/releases/latest/download/Optishot.Remote.Controller.Windows32.exe)) and open the application
 2. Connect to the same WiFi on your computer and phone/tablet
 3. Follow the instructions in the application to setup permissions and open the remote control url on your phone
 4. Open OptiShot2 (be sure to keep this application running)
