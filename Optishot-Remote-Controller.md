@@ -13,3 +13,7 @@
 **Instructions**
 
 ![Instructions](https://github.com/kyle-apex/optishot-remote-controller/blob/master/public/app-instructions.png?raw=true)
+
+**Troubleshooting**
+- You may need to turn off your firewall
+- If the Windows version does not open, try the Windows32 version
